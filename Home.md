@@ -10,7 +10,7 @@ Modello la punta finale "ad arco" del manico, sporgente verso l' esterno, sposta
 # Modellazione della testa della forchetta.
 Comincio a formare la testa della posata creando la forma molto sinuosa che le appartiene: aggiungo un _loop_ orizzontale a metà della testa e due verticali a metà dell' altezza dei denti laterali per creare la forma angolata che verrà smussata dal _turbosmooth_. <br>
 Sposto e scalo i vertici per replicare la forma della forchetta, con _edit mesh_ e _soft selection_ attivi (_falloff_ basso). <br>
-Elimino i _loops_ superflui orizzontali al centro dell' oggetto, su tutto il perimetro della posata: selezionando il modificatore _edit poly_, scelgo la modifica per _edge_; scelgo il parametro _loop_ e, tornando sul modello, faccio doppio clic sul loop da rimuovere (per selezionarlo nella sua interezza); poi scelgo il comando _remove_ e contemporaneamente premo _ctrl_ _alt_ (in modo da rimuovere anche i vertici pertinenti). <br>
+Elimino i _loops_ superflui orizzontali al centro dell' oggetto, su tutto il perimetro della posata: selezionando il modificatore _edit poly_, scelgo la modifica per _edge_; scelgo il parametro _loop_ e, tornando sul modello, faccio doppio clic sul loop da rimuovere (per selezionarlo nella sua interezza); poi scelgo il comando _remove_ e contemporaneamente premo _ctrl_ + _alt_ (in modo da rimuovere anche i vertici pertinenti). <br>
 Alzo i denti (spostando) rispetto alla concavità della parte anteriore e ne chiudo leggermente le punte verso l' interno per ricreare la forma voluta, con _edit mesh_ e _soft selection_ attivi (ancora un _falloff_ basso). <br>
 Miglioro la sinuosità dell' incavo tra i denti e stringo il dente centrale (scalando).
 # Rifinitura dell' oggetto.
