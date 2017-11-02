@@ -1,9 +1,9 @@
 Welcome to the labmod17_ex1 wiki!
-# Modellazione di una posata da insalatiera
+# Modellazione di una posata da insalatiera.
 Per prima cosa inserisco le immagini dell'oggetto (che cancellerò dopo aver dato una prima forma alla posata), orientate secondo gli assi. <br>
 Creo il _box_, da cui ricaverò interamente la forchetta. <br>
 Divido il _box_ in _loops_, nel numero che mi permette di creare i dislivelli dell'oggetto.
-# Modellazione del manico
+# Modellazione del manico.
 Inizio a modellare il manico: selezionando il modificatore _edit mesh_, inizio a scalare e spostare i vertici; creo la cavità sotto al manico spostando i vertici con la _soft selection_ accesa, con un _falloff_ elevato ed un _bubble_ con valore 1 (creando in questo modo un arco). <br>
 Finisco di modellare il manico nella parte del "collo", scalando, alzando ed abbassando i vertici per ottenere il volume corretto di questo. <br>
 Modello la punta finale "ad arco" del manico, sporgente verso l' esterno, spostando e scalando ulteriormente i vertici (con _edit mesh_, _soft selection_ accesa e un _falloff_ basso). <br>
